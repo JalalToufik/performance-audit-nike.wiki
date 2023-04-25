@@ -28,12 +28,47 @@ Daarbij ben ik gaan bekijken welke Opportunities en Diagnostics zijn gevonden en
 
 ### Largest Contentful Paint (LCP)
 
+**Wat is het?**
+Largest Contentful Paint (LCP) is een belangrijke, gebruikersgerichte maatstaf voor het meten van de waargenomen laadsnelheid, omdat het het punt in de tijdlijn voor het laden van de pagina markeert wanneer de hoofdinhoud van de pagina waarschijnlijk is geladen. Een snel LCP helpt de gebruiker gerust te stellen dat de pagina nuttig is.
+
+**Wat zegt PageSpeed**
+
+Hier laat Pagespeed een filmrol zien van het proces bij het opstarten van de website.
+
+<img width="952" alt="Scherm­afbeelding 2023-04-25 om 16 47 08" src="https://user-images.githubusercontent.com/112856590/234314887-01714c50-0a26-4c83-89e1-e0e04b978260.png">
+
+LCP staat echter nog in het rood dus er is zeker nog ruimte voor verbetering.
+
+<img width="469" alt="Scherm­afbeelding 2023-04-25 om 15 52 15" src="https://user-images.githubusercontent.com/112856590/234298613-20c21412-aa22-4162-b023-2dac481cfdb7.png">
+
+**Oplossing**
+
+1. Om de performance te verbeteren is het aanbevolen om ongebruikte Javascript te beperken, dit stelt het laden van scripts uit totdat ze nodig zijn zodat er minder bytes worden verbruikt door netwerkactiviteit.
+
+2. Het verwijderen van bronnen die de weergaven blokkeren (Hier wordt er bedoeld dat de ontwikkelaar vaak scripts van third-party gebruikt om functionaliteit toe te voegen, zoals analyses, advertenties, widgets voor klantenondersteuning en toestemmingsbeheer. Dit kan echter problemen veroorzaken die van invloed zijn op zowel de gebruikerservaring.
+
+3. Afbeelding van grote weergaven vooraf laten laden. Als het LCP-element dynamisch wordt toegevoegd aan de pagina, moet je de afbeelding vooraf laden om LCP te optimaliseren. Om een afbeelding vooraf te laden gebruik je in de HTML-opmaak <rel="preload">.
+
+
+
+
+
+
+
 ### Cumulative Layout Shift (CLS)
+
+**Wat is het?**
 
 ### First Contentful Paint (FCP)
 
+**Wat is het?**
+
 ### Speed Index (SI)
 
+**Wat is het**
+
 ### Total Blocking Time (TBT)
+
+**Wat is het?**
 
 
