@@ -28,10 +28,10 @@ Daarbij ben ik gaan bekijken welke Opportunities en Diagnostics zijn gevonden en
 
 ## Largest Contentful Paint (LCP)
 
-**Wat is het?**
+###Wat is het?
 Largest Contentful Paint (LCP) is een belangrijke, gebruikersgerichte maatstaf voor het meten van de waargenomen laadsnelheid, omdat het het punt in de tijdlijn voor het laden van de pagina markeert wanneer de hoofdinhoud van de pagina waarschijnlijk is geladen. Een snel LCP helpt de gebruiker gerust te stellen dat de pagina nuttig is.
 
-**Wat zegt PageSpeed**
+###Wat zegt PageSpeed
 
 Hier laat Pagespeed een filmrol zien van het proces bij het opstarten van de website.
 
@@ -41,7 +41,7 @@ LCP staat echter nog in het rood dus er is zeker nog ruimte voor verbetering.
 
 <img width="469" alt="Scherm­afbeelding 2023-04-25 om 15 52 15" src="https://user-images.githubusercontent.com/112856590/234298613-20c21412-aa22-4162-b023-2dac481cfdb7.png">
 
-**Oplossing**
+###Oplossing
 
 1. Om de performance te verbeteren is het aanbevolen om ongebruikte Javascript te beperken, dit stelt het laden van scripts uit totdat ze nodig zijn zodat er minder bytes worden verbruikt door netwerkactiviteit.
 
@@ -53,18 +53,36 @@ LCP staat echter nog in het rood dus er is zeker nog ruimte voor verbetering.
 
 ## Cumulative Layout Shift (CLS)
 
-**Wat is het?**
+### Wat is het?
+
+Cumulatieve lay-outverschuiving (CLS) is een belangrijke, gebruikersgerichte maatstaf voor het meten van visuele stabiliteit, omdat het helpt te kwantificeren hoe vaak gebruikers onverwachte lay-outverschuivingen ervaren. Een lage CLS helpt ervoor te zorgen dat de pagina er goed uitziet.
+
+### Wat zegt PageSpeed
+
+### Oplossing
 
 ## First Contentful Paint (FCP)
 
-**Wat is het?**
+### Wat is het?
+
+### Wat zegt PageSpeed
+
+### Oplossing
 
 ## Speed Index (SI)
 
-**Wat is het**
+### Wat is het
+
+### Wat zegt PageSpeed
+
+### Oplossing
 
 ## Total Blocking Time (TBT)
 
-**Wat is het?**
+### Wat is het?
+
+### Wat zegt PageSpeed
+
+### Oplossing
 
 
