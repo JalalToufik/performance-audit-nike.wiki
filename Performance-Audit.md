@@ -1,12 +1,12 @@
 Voor deze opdracht maak ik een analyse op een bestaande website om een Performance Audit voor te doen. Het is interessant om een website te analyseren die niet goed performed. Eerst doe ik een audit en daarna ben ik gaan bekijken hoe de performance zou kunnen worden verbeterd. Na de analyse documenteer ik mijn bevindingen.
 
-Eerst ben ik een website gaan zoeken die ik wilde testen in PageSpeed Insights (https://pagespeed.web.dev/)
-
 **Gekozen website voor de audit is:** https://www.nike.com/nl/ 
 
 <img width="1650" alt="Scherm­afbeelding 2023-04-25 om 15 15 09" src="https://user-images.githubusercontent.com/112856590/234288069-9888d13b-e41d-4fab-8899-46f616b85bc3.png">
 
 ## PageSpeed Insights
+
+Hier ben ik mijn gekozen website gaan testen in PageSpeed Insights (https://pagespeed.web.dev/)
 
 ### Mobile
 
