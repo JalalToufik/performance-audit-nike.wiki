@@ -28,10 +28,10 @@ Daarbij ben ik gaan bekijken welke Opportunities en Diagnostics zijn gevonden en
 
 ## Largest Contentful Paint (LCP)
 
-###Wat is het?
+### Wat is het?
 Largest Contentful Paint (LCP) is een belangrijke, gebruikersgerichte maatstaf voor het meten van de waargenomen laadsnelheid, omdat het het punt in de tijdlijn voor het laden van de pagina markeert wanneer de hoofdinhoud van de pagina waarschijnlijk is geladen. Een snel LCP helpt de gebruiker gerust te stellen dat de pagina nuttig is.
 
-###Wat zegt PageSpeed
+### Wat zegt PageSpeed
 
 Hier laat Pagespeed een filmrol zien van het proces bij het opstarten van de website.
 
@@ -41,7 +41,7 @@ LCP staat echter nog in het rood dus er is zeker nog ruimte voor verbetering.
 
 <img width="469" alt="Scherm­afbeelding 2023-04-25 om 15 52 15" src="https://user-images.githubusercontent.com/112856590/234298613-20c21412-aa22-4162-b023-2dac481cfdb7.png">
 
-###Oplossing
+### Oplossing
 
 1. Om de performance te verbeteren is het aanbevolen om ongebruikte Javascript te beperken, dit stelt het laden van scripts uit totdat ze nodig zijn zodat er minder bytes worden verbruikt door netwerkactiviteit.
 
@@ -59,7 +59,23 @@ Cumulatieve lay-outverschuiving (CLS) is een belangrijke, gebruikersgerichte maa
 
 ### Wat zegt PageSpeed
 
+Tijdens de test heeft NIKE geen last van CLS en heeft betreft deze metric goed gepresenteerd.
+
+<img width="472" alt="Scherm­afbeelding 2023-04-25 om 17 18 27" src="https://user-images.githubusercontent.com/112856590/234324202-8883b1df-468e-4105-9e29-3da006b80dc0.png">
+
 ### Oplossing
+
+1. Wat nog wel beter kan is het toevoegen van een expliciete breedte en hoogte in voor afbeeldingselementen om opmaakverschuivingen te voorkomen en CLS meer te verbeteren.
+
+2. Niet-samengestelde animaties vermijden. Animaties die niet samengesteld zijn, kunnen langzaam zijn en ertoe leiden dat de CLS toeneemt.
+
+Hier 3 tips 
+
+* Stick to transform and opacity changes for your animations.
+* Promote moving elements with will-change or translateZ.
+* Avoid overusing promotion rules; layers require memory and management.
+
+<img width="957" alt="Scherm­afbeelding 2023-04-25 om 17 29 28" src="https://user-images.githubusercontent.com/112856590/234327224-19125669-61d7-414b-9091-56a6d7eabd73.png">
 
 ## First Contentful Paint (FCP)
 
