@@ -26,7 +26,7 @@ Per metrics ben ik gaan informeren wat het is, wat het meet en hoe je het zou ku
 
 Daarbij ben ik gaan bekijken welke Opportunities en Diagnostics zijn gevonden en ben ik dit gaan documenteren per Metrics en hoe dit kan worden verbeterd.
 
-## Largest Contentful Paint (LCP)
+## 1. Largest Contentful Paint (LCP)
 
 ### Wat is het?
 Largest Contentful Paint (LCP) is een belangrijke, gebruikersgerichte maatstaf voor het meten van de waargenomen laadsnelheid, omdat het het punt in de tijdlijn voor het laden van de pagina markeert wanneer de hoofdinhoud van de pagina waarschijnlijk is geladen. Een snel LCP helpt de gebruiker gerust te stellen dat de pagina nuttig is.
@@ -51,7 +51,7 @@ LCP staat echter nog in het rood dus er is zeker nog ruimte voor verbetering.
 
 <img width="952" alt="Scherm­afbeelding 2023-04-25 om 16 53 20" src="https://user-images.githubusercontent.com/112856590/234320562-e1df410c-1bd6-4fea-9eb1-47ebd36e268f.png">
 
-## Cumulative Layout Shift (CLS)
+## 2. Cumulative Layout Shift (CLS)
 
 ### Wat is het?
 
@@ -77,15 +77,25 @@ Hier 3 tips
 
 <img width="957" alt="Scherm­afbeelding 2023-04-25 om 17 29 28" src="https://user-images.githubusercontent.com/112856590/234327224-19125669-61d7-414b-9091-56a6d7eabd73.png">
 
-## First Contentful Paint (FCP)
+## 3. First Contentful Paint (FCP)
 
 ### Wat is het?
 
+First Contentful Paint (FCP) is een belangrijke, gebruikersgerichte maatstaf voor het meten van de waargenomen laadsnelheid, omdat het het eerste punt in de laadtijdlijn van de pagina markeert waar de gebruiker iets op het scherm kan zien. Een snelle FCP helpt de gebruiker gerust te stellen dat er iets is gebeurt.
+
 ### Wat zegt PageSpeed
+
+Nike presteert betreft deze metric niet heel slecht, maar nog wel ruimte voor verbetering.
+
+<img width="460" alt="Scherm­afbeelding 2023-04-25 om 17 32 46" src="https://user-images.githubusercontent.com/112856590/234328120-6b1ea894-d972-464e-bc7a-4df7cb0d5c95.png">
 
 ### Oplossing
 
-## Speed Index (SI)
+1. Bronnen blokkeren de eerste weergave (FP) voor je pagina. Overweeg kritieke JS/css inline te leveren en alle niet-kritieke JS/stijlen uit te stellen. Het doel is om de impact van deze render-blocking URL's te verminderen door kritieke bronnen inline te plaatsen, niet-kritieke bronnen uit te stellen en alles wat ongebruikt is te verwijderen.
+
+<img width="956" alt="Scherm­afbeelding 2023-04-25 om 17 34 16" src="https://user-images.githubusercontent.com/112856590/234328683-c19cd5d3-aeef-4f11-9027-feba0cb71164.png">
+
+## 4. Speed Index (SI)
 
 ### Wat is het
 
@@ -93,7 +103,7 @@ Hier 3 tips
 
 ### Oplossing
 
-## Total Blocking Time (TBT)
+## 5. Total Blocking Time (TBT)
 
 ### Wat is het?
 
