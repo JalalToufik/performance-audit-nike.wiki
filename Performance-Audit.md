@@ -8,15 +8,15 @@ Voor deze opdracht maak ik een analyse op een bestaande website om een Performan
 
 Hier ben ik mijn gekozen website gaan testen in PageSpeed Insights (https://pagespeed.web.dev/)
 
-### Mobile
+### Mobile test
 
 Na de analyse gaf PageSpeed aan dat de website **niet** is geslaagd en krijgt daarbij een lage score van **25**.
 
 <img width="966" alt="Scherm­afbeelding 2023-04-25 om 15 28 15" src="https://user-images.githubusercontent.com/112856590/234291978-600afd37-b1b0-4064-ba4b-1be0cca93ee7.png">
 
-### Desktop
+### Desktop test
 
-Na de analyse gaf PageSpeed aan dat de website **niet** is geslaagd en krijgt daarbij een lage score van **41**
+Hier gaf PageSpeed aan dat de website een score van **41** heeft behaald, ietsjes beter dan de mobile versie.
 
 <img width="966" alt="Scherm­afbeelding 2023-04-25 om 15 30 28" src="https://user-images.githubusercontent.com/112856590/234292622-a18f2fb1-062e-4fd2-b2e0-0eda818abd0b.png">
 
