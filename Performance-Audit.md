@@ -22,6 +22,10 @@ Na de analyse gaf PageSpeed aan dat de website **niet** is geslaagd en krijgt da
 
 ## Metrics
 
+Per metrics ben ik gaan informeren wat het is, wat het meet en hoe je het zou kunnen verbeteren dit heb ik gedaan door te klikken op (Learn more) in de PageSpeed Insights rapport bij de Metrics
+
+Daarbij ben ik gaan bekijken welke Opportunities en Diagnostics zijn gevonden en ben ik dit gaan documenteren per Metrics en hoe dit kan worden verbeterd.
+
 ### Largest Contentful Paint (LCP)
 
 ### Cumulative Layout Shift (CLS)
@@ -33,7 +37,3 @@ Na de analyse gaf PageSpeed aan dat de website **niet** is geslaagd en krijgt da
 ### Total Blocking Time (TBT)
 
 
-Lees per metrics wat het is, wat het meet en hoe je het zou kunnen verbeteren
-Kik Learn more in de PageSpeed Insights rapprt bij de Metrics
-Bekijk welke Opportunities en Diagnostics zijn gevonden
-Documenteer per Metrics wat je hebt gevonden en hoe dit kan worden verbeterd
