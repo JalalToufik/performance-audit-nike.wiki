@@ -26,7 +26,7 @@ Per metrics ben ik gaan informeren wat het is, wat het meet en hoe je het zou ku
 
 Daarbij ben ik gaan bekijken welke Opportunities en Diagnostics zijn gevonden en ben ik dit gaan documenteren per Metrics en hoe dit kan worden verbeterd.
 
-### Largest Contentful Paint (LCP)
+## Largest Contentful Paint (LCP)
 
 **Wat is het?**
 Largest Contentful Paint (LCP) is een belangrijke, gebruikersgerichte maatstaf voor het meten van de waargenomen laadsnelheid, omdat het het punt in de tijdlijn voor het laden van de pagina markeert wanneer de hoofdinhoud van de pagina waarschijnlijk is geladen. Een snel LCP helpt de gebruiker gerust te stellen dat de pagina nuttig is.
@@ -49,13 +49,9 @@ LCP staat echter nog in het rood dus er is zeker nog ruimte voor verbetering.
 
 3. Afbeelding van grote weergaven vooraf laten laden. Als het LCP-element dynamisch wordt toegevoegd aan de pagina, moet je de afbeelding vooraf laden om LCP te optimaliseren. Om een afbeelding vooraf te laden gebruik je in de HTML-opmaak <rel="preload">.
 
+<img width="952" alt="Scherm­afbeelding 2023-04-25 om 16 53 20" src="https://user-images.githubusercontent.com/112856590/234320562-e1df410c-1bd6-4fea-9eb1-47ebd36e268f.png">
 
-
-
-
-
-
-### Cumulative Layout Shift (CLS)
+## Cumulative Layout Shift (CLS)
 
 **Wat is het?**
 
