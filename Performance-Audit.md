@@ -99,16 +99,40 @@ Nike presteert betreft deze metric niet heel slecht, maar nog wel ruimte voor ve
 
 ### Wat is het
 
+Snelheidsindex (SI) is een prestatiemaatstaf voor het laden van pagina's die meet hoe snel de inhoud van een pagina zichtbaar wordt gevuld. Speed ​​Index is afhankelijk van de grootte van de viewport en wordt uitgedrukt in milliseconden: hoe minder tijd, hoe beter de score.
+
 ### Wat zegt PageSpeed
 
+Betreft SI heeft Nike nog zeker wel wat verbeteringen nodig aangezien ze op deze metric een onvoldoende halen.
+
+<img width="460" alt="Scherm­afbeelding 2023-04-25 om 17 44 08" src="https://user-images.githubusercontent.com/112856590/234331307-00c2d29a-4c55-41f4-82ae-f6e3c667b31a.png">
+
 ### Oplossing
+
+1. Dit is op te lossen door alle andere Metrics te enhancen.
 
 ## 5. Total Blocking Time (TBT)
 
 ### Wat is het?
 
+Total Blocking Time (TBT) is een belangrijke meetwaarde in het laboratorium voor het meten van de load-responsiveness. Het helpt bij het kwantificeren van de ernst van hoe niet-interactief een pagina is, voordat deze betrouwbaar interactief wordt. Een lage TBT zorgt ervoor dat de pagina bruikbaar is.
+
 ### Wat zegt PageSpeed
 
+Betreft deze metric haalt Nike ook een zware onvoldoende voor performance.
+
+<img width="465" alt="Scherm­afbeelding 2023-04-25 om 17 52 58" src="https://user-images.githubusercontent.com/112856590/234333625-3e479736-4c7b-486c-875c-4b1349890e14.png">
+
 ### Oplossing
+
+1. Vermijd een overmatig grote DOM. Een grote DOM vergroot het geheugengebruik, en veroorzaakt langere stijlberekeningen.
+
+* Tip: DOM-knooppunten alleen maken wanneer dat nodig is, en vernietig knooppunten wanneer ze niet langer nodig zijn. Als u momenteel een grote DOM-structuur verzendt, probeer dan uw pagina te laden en handmatig te noteren welke knooppunten worden weergegeven. Misschien kunt u de niet-weergegeven knooppunten uit het oorspronkelijk geladen document verwijderen en ze alleen maken na een relevante gebruikersinteractie, zoals scrollen of klikken op een knop.
+
+2. Primaire threadbewerkingen minimaliseren. Overweeg de tijd te verminderen die aan het parseren, compileren en uitvoeren van JS wordt besteed. Het leveren van kleinere JS-payloads kan hierbij helpen.
+
+3. Verkort de JavaScript-uitvoeringstijd. Overweeg de tijd te verminderen die aan parseren, compileren en uitvoeren van JS wordt besteed. Het leveren van kleinere JS-payloads kan hierbij helpen.
+
+<img width="955" alt="Scherm­afbeelding 2023-04-25 om 17 54 34" src="https://user-images.githubusercontent.com/112856590/234334038-86258acd-e0f5-4821-83b6-351bee0ce693.png">
 
 
